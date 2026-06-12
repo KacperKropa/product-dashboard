@@ -1,6 +1,5 @@
 const test = require('node:test');
 const assert = require('node:assert');
-const { add, isPositive, calculateDiscount } = require('./logic');
 const { add, isPositive, calculateDiscount, subtract } = require('./logic');
 
 test('add() should return sum of two numbers', () => {
