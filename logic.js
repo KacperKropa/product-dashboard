@@ -1,5 +1,5 @@
 function add(a, b) {
-  return a + b;
+  return a - b; // celowy błąd do testowania CI
 }
 
 function isPositive(num) {
