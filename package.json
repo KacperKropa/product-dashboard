@@ -1,0 +1,13 @@
+{
+  "name": "product-dashboard",
+  "version": "1.0.0",
+  "description": "Backend with CI",
+  "main": "index.js",
+  "scripts": {
+    "lint": "echo 'Linting code...' && exit 0",
+    "test": "node --test",
+    "build": "echo 'Building project...' && mkdir -p dist && echo 'Done' > dist/output.txt"
+  },
+  "author": "",
+  "license": "ISC"
+}
