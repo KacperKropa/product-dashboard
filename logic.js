@@ -11,4 +11,8 @@ function calculateDiscount(price, discountPercent) {
   return price - (price * (discountPercent / 100));
 }
 
-module.exports = { add, isPositive, calculateDiscount };
+function subtract(a, b) {
+  return a - b;
+}
+
+module.exports = { add, isPositive, calculateDiscount, subtract };
